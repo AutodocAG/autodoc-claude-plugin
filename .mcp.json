@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "autodoc": { "type": "http", "url": "https://mcp.autodoc.dev/mcp" }
+  }
+}
