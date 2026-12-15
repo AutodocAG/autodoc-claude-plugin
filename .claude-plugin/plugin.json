@@ -1,14 +1,14 @@
 {
   "name": "autodoc",
   "displayName": "AUTODOC",
-  "version": "1.9.9",
-  "description": "What your vehicle needs: parts, tyres, engine oil and accessories for cars, vans, motorcycles and trucks from AUTODOC's shops in 27 European countries.",
+  "version": "1.9.10",
+  "description": "Compare parts for cars and vans in 27 European countries, motorcycle and truck parts in 26, and tyres by size in 23. Check local prices and stock.",
   "author": {
     "name": "AUTODOC SE",
     "url": "https://www.autodoc.de"
   },
   "homepage": "https://www.autodoc.de",
-  "documentationUrl": "https://help.autodoc.de",
+  "documentationUrl": "https://github.com/AutodocAG/autodoc-claude-plugin/blob/main/README.md",
   "supportUrl": "https://www.autodoc.de/services/contacts",
   "license": "Apache-2.0",
   "keywords": [
@@ -40,5 +40,5 @@
   ],
   "privacyPolicyUrl": "https://www.autodoc.de/services/datenschutz",
   "termsOfServiceUrl": "https://www.autodoc.de/services/agb",
-  "icon": "./icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }

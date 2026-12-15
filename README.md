@@ -1,72 +1,72 @@
 # AUTODOC for Claude
 
-Find parts, tyres, engine oil and accessories for your car, van, motorcycle or truck, and compare what AUTODOC's shop in your country lists for your model.
+Find parts for your vehicle, check a part number or compare tyre prices in your local AUTODOC shop. You can also ask about delivery, payment or returns. Searching the public catalogue requires no AUTODOC account.
 
-Tell Claude your country, vehicle and what you need. Search for one part or up to eight types of parts for a service or repair. You can also use a part number, the vehicle manufacturer's original number or a barcode (EAN).
+AUTODOC SE is the publisher. The [shop](https://www.autodoc.de) lists the company in its [legal notice](https://www.autodoc.de/services/impressum). The plugin connects to the catalogue service at `https://mcp.autodoc.dev/mcp`. The [plugin repository](https://github.com/AutodocAG/autodoc-claude-plugin) contains the connection settings and the search skill.
 
-Compare brands, prices including VAT, stock and delivery times where available. Check the vehicle version and any restrictions on the product page before ordering. Ask about delivery, payment or returns to get answers from AUTODOC's help pages.
+## Install the plugin
 
-AUTODOC has sold vehicle parts online since 2008, with shops in 27 European countries. No account is needed to search. When you have chosen, you order on the AUTODOC website.
+If AUTODOC is available in your Claude plugin directory, open **Customize → Plugins**, select AUTODOC and check the publisher. Install it, then open its **Connectors** tab and connect AUTODOC. Start a new chat. In Claude Code, open a new session using the same Claude account or run `/reload-plugins` if supported.
 
-## Install
+## Connect directly without the plugin
 
-After publication in the directory, use the following steps.
+You can use the remote MCP connector on its own. If the plugin already connects you to AUTODOC, one connection is enough.
 
-- claude.ai, Claude Desktop and Cowork: add AUTODOC from the directory (Customize > Plugins), then connect the AUTODOC connector on the plugin's Connectors tab.
-- Claude Code: it appears in your next session on that account (or run `/reload-plugins`).
+1. Open [Connectors](https://claude.ai/customize/connectors). If AUTODOC is listed, check the publisher and follow the connection steps.
+2. To add it by URL on an individual plan, choose **Add → Add custom connector** if available. On Team or Enterprise, an owner first adds it under [Organization settings → Connectors](https://claude.ai/admin-settings/connectors). Members can then connect from their own connector list.
+3. Enter **AUTODOC** and `https://mcp.autodoc.dev/mcp`. Choose **No sign-in** if asked. The public catalogue does not need an API key, password or custom headers.
+4. Enable AUTODOC in a new chat. Try one of the searches below. For differences between plans, see [Claude’s guide to custom connectors](https://claude.com/docs/connectors/custom/add-unlisted).
 
-## What you can ask
+## Try a search
 
-- "Front brake pads for my 2015 VW Polo 1.2 TSI, 90 PS."
-- "Oil filter for my 2019 Yamaha MT-07, 75 PS."
-- "Winter tyres 205/55 R16."
-- "Which engine oil for my 2017 Skoda Octavia 3 2.0 TDI, 150 PS?"
-- "My front brakes squeak when I stop. What should I replace on my 2014 Ford Focus hatchback 1.6, 125 PS?"
-- "How do I return a part I bought from AUTODOC?"
+- UK: front discs and pads for a 2015 VW Golf 7 hatchback 1.6 TDI 110 PS front-wheel drive.
+- What is the UK price and availability of BOSCH 0 986 494 104?
+- Find winter tyres in size 205/55 R16 for the UK.
+- How do I return a part bought from AUTODOC UK?
+
+Start with the country where you order. For vehicle parts, include the model, body style, year, engine, power and drive type if known. If more than one version matches, Claude may ask you to choose. You can look up an article number without describing a vehicle.
+
+Car and van searches cover 27 European countries. Motorcycle and truck searches cover 26, excluding Ireland. Tyre searches cover 23, excluding Greece, Ireland, Lithuania and Luxembourg. Product ranges vary by shop.
+
+## Check the result before buying
+
+Catalogue results apply to vehicle models. Even a VIN search cannot confirm a fit for your individual vehicle. Check variant restrictions, specifications, safety information, seller, price, stock and delivery terms on the linked product page. Prices and stock can change. If a listing is unclear, [ask AUTODOC for help](https://www.autodoc.de/services/contacts).
+
+You order and pay on the shop website. The connector cannot see an account, change a basket, place an order or retrieve private order data. It does not look up number plates, export the catalogue or monitor prices.
 
 ## What the tools do
 
-Every tool only reads: none places an order, changes a basket or sees an account.
-
-| Tool | What it does |
+| Read-only tool | Result |
 | --- | --- |
-| `find_vehicle` | Finds your vehicle from make, model, year and engine, or the HSN and TSN codes on a German registration document |
-| `identify_vin` | Identifies a car or van from its VIN (on the registration document) |
-| `search_parts` | Lists the parts AUTODOC has for your vehicle: one part or up to eight types of parts for a service or repair |
-| `search_products` | Searches the shop by words, part number, OE number or barcode |
-| `product_details` | Gives one product's details, and whether AUTODOC lists it for your vehicle |
-| `search_tyres` | Finds car and van tyres by size and season |
-| `shop_help` | Gives AUTODOC's own help pages and live chat for orders, returns, delivery and payment |
-| `show_cards` | Shows the cards of each further part when you ask for several parts at once |
+| `find_vehicle` | Vehicle candidates by make, model, year and engine, or German HSN and TSN codes |
+| `identify_vin` | A car or van model from a VIN, sometimes with a request for more details |
+| `search_parts` | Products listed for a vehicle, up to eight types of parts per search |
+| `search_products` | Shop results for keywords, part numbers, original equipment numbers or EAN barcodes |
+| `product_details` | A product’s specifications, price, availability and any model listing found |
+| `search_tyres` | Tyres by known size and season |
+| `shop_help` | AUTODOC help pages and customer service links |
+| `show_cards` | Cards for another group when a search covers several parts |
 
-Two more, `cards` and `search_products_from_cards`, only update the product cards on screen. The skill `autodoc-car-parts` guides Claude through catalogue searches.
+In clients with cards, `cards` and `search_products_from_cards` support the interface. Some clients show only text and links. The plugin also includes the `autodoc-car-parts` skill. A direct connection provides the server tools without installing that skill.
 
-## What it is not for
+## Data and privacy
 
-- Collecting the catalogue in bulk, exports or price monitoring.
-- Orders: Claude cannot place or see them; it gives you AUTODOC's help pages and live chat.
-- Number plates: they are not looked up.
-- A check that a part fits your own vehicle: AUTODOC lists parts for a vehicle model.
+Claude sends search arguments to the catalogue service. They can include country, language, search terms, vehicle details, a part number, a product link, the topic of a question, prior search references and a VIN if supplied. You can start with vehicle specifications instead. Avoid sending documents, account details, payment information or order numbers.
 
-## What is sent
+The service keeps recent suggestions in memory for up to three minutes and card results for up to six hours. To limit repeated vehicle lookups it keeps a keyed fingerprint of the lookup and caller for up to one hour.
 
-For each search, Claude sends the AUTODOC connector (https://mcp.autodoc.dev/mcp) only what the search needs: your vehicle (make, model, year, engine, details from the registration document or the VIN), the part and where on the vehicle, your answers to its questions, the parts already searched in this chat, a part number or an AUTODOC product link, the subject of a question to AUTODOC (such as returns or an order's status), and your country and language. The conversation itself is not sent. The connector keeps recent part searches in memory for up to three minutes and product card results for up to six hours. To limit abuse, it uses the connecting client’s IP address for up to 24 hours. For a hosted assistant this is the platform’s address. For a direct connection it can be your device’s address.
+When Claude connects through a hosted service, AUTODOC sees the address of that service. When software on your device connects directly, AUTODOC may see your IP address. The connector keeps the caller’s IPv4 address or IPv6 prefix for up to 24 hours to limit repeated requests. These limits describe the connector’s memory. Hosting and network logs are separate. See [AUTODOC’s privacy notice](https://www.autodoc.de/services/datenschutz) and [shop terms](https://www.autodoc.de/services/agb). Contact AUTODOC about questions specific to this connection.
 
-Privacy policy: https://www.autodoc.de/services/datenschutz
+## Troubleshooting and support
 
-## Troubleshooting
+- **Connection missing.** Check the connector settings and workspace permissions, then open a fresh chat.
+- **No cards.** Ask for article numbers, prices and links in the reply.
+- **Wrong country.** Name the country of purchase or the exact shop.
+- **No results.** Check the vehicle version or part number. An empty result does not rule out compatible parts.
+- **Link did not open.** Look for Claude’s confirmation dialog and check the destination before continuing.
 
-- Claude says the connector is not connected: open Customize > Plugins > AUTODOC > Connectors and connect it, then start a new chat.
-- No cards: some apps show text only, with the products' prices and links.
-- Another country's shop: name your country or the shop, such as "autodoc.co.uk".
-- No parts for your vehicle: add the engine, its power or the year, or the VIN of a car or van.
-
-## Support and security
-
-- Support: https://www.autodoc.de/services/contacts
-- Help center: https://help.autodoc.de
-- Report security issues through the [contact page](https://www.autodoc.de/services/contacts). Describe how to reproduce the issue and omit personal details, VINs and order numbers.
+For product help or to report a security concern, [contact AUTODOC](https://www.autodoc.de/services/contacts). Describe how to reproduce the issue and leave out personal details, VINs and order numbers.
 
 ## Licence
 
-Apache-2.0 (`LICENSE`), for the files of this folder. AUTODOC, its name and logo are trademarks of AUTODOC SE; the licence grants no rights to them.
+The [Apache 2.0 licence](LICENSE) covers the files in this folder. AUTODOC and its logo are trademarks of AUTODOC SE. The licence grants no trademark rights.

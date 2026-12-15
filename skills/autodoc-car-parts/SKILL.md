@@ -7,11 +7,15 @@ description: Finds parts, engine oil, tyres and accessories for cars, vans, moto
 
 Find what AUTODOC's catalogue lists for the user's car, van, motorcycle or truck in their country's shop.
 
-The user's own instructions come first: when they ask for another source, a different approach or no search, follow them.
+Respect the user's choice of source. If they decline a catalogue search, skip the AUTODOC tools.
 
 If no AUTODOC tool is available in this conversation, say that the AUTODOC connector isn't connected yet and can be connected in the app's plugin settings, and answer without product data: no products, prices or links from memory.
 
 ## Find the products
+
+Car and van searches cover 27 European countries. Motorcycle and truck parts are available in 26, excluding Ireland. Tyre searches cover 23, excluding Greece, Ireland, Lithuania and Luxembourg. When a category is unavailable for the selected country, explain the limit. Keep the requested country unless the user chooses another shop.
+
+Send only the details needed for the search. Omit names, addresses, contact information, payment details, order numbers and unrelated conversation. A VIN is optional. Avoid asking for documents.
 
 - A symptom of the user's own vehicle, and they ask which parts they need, what to replace or buy, or to fix it: search the likely parts at once in one `search_parts` call, asking for the vehicle first if none is given.
 - A symptom, and they ask only what causes it: give the likely causes, then offer to look up their parts on AUTODOC by name, asking whether they want all, some or none. Use an AUTODOC tool once they choose: one `search_parts` call for exactly those parts, asking for a missing vehicle then.
@@ -34,8 +38,8 @@ Number plates are not looked up here. The AUTODOC connector does not offer GPS t
 
 - Reply in the user's language, even when the shop's pages are in another, and name the AUTODOC shop used.
 - Present the returned products as choices; recommend some or add up a set's price only when the user asks, naming the products and quantities used.
-- Describe products as listed for the vehicle model only when the result gives that listing; a shop-wide product search is not one. Explain relevant differences using returned specifications and OE numbers, and ask the user to compare them with the part fitted before buying.
-- Call a product approved, type-approved (E-mark) or road-legal only where its returned specifications say so, and give a product's safety note with it when the result names one.
+- Describe a product as listed for the model only when the result confirms that listing in the selected shop. A shop-wide product search alone gives no fitment evidence. If information conflicts or is missing, explain the uncertainty and offer AUTODOC help. Explain relevant differences using returned specifications and OE numbers, and ask the user to compare them with the part fitted before buying.
+- Remind the user to check restrictions and product safety information on the linked shop page before ordering. Call a product approved, type-approved (E-mark) or road-legal only where its returned specifications say so, and give a product's safety note with it when the result names one.
 - Keep brand names, part numbers, prices including VAT, availability and delivery information as returned; the price, stock and link of an AUTODOC product come from the AUTODOC results, not from web pages.
 - If the app supports product cards, make the display calls named in the result in the order given. Claude displays the first part automatically. For each further part, use `show_cards` with the part number supplied by the result. Skip display calls in text-only clients and for products already on screen.
 - Include product links exactly as returned, with their parameters (`?utm_…`). When cards are unavailable, give product names, prices and links in the reply.
