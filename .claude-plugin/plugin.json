@@ -1,8 +1,8 @@
 {
   "name": "autodoc",
   "displayName": "AUTODOC",
-  "version": "1.9.10",
-  "description": "Compare parts for cars and vans in 27 European countries, motorcycle and truck parts in 26, and tyres by size in 23. Check local prices and stock.",
+  "version": "1.9.11",
+  "description": "Find parts for your vehicle",
   "author": {
     "name": "AUTODOC SE",
     "url": "https://www.autodoc.de"

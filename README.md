@@ -1,6 +1,12 @@
 # AUTODOC for Claude
 
-Find parts for your vehicle, check a part number or compare tyre prices in your local AUTODOC shop. You can also ask about delivery, payment or returns. Searching the public catalogue requires no AUTODOC account.
+Find parts, tyres, engine oil and accessories for your car, van, motorcycle or truck.
+
+Tell AUTODOC what you drive and what you’re looking for. If you already know the part number or tyre size, you can start there too.
+
+Compare brands and prices, see what’s in stock and check when your order could arrive. You can also ask about shipping, payment and returns.
+
+You don’t need an AUTODOC account to search. Products and delivery options vary by country. When you’ve found what you need, check that it fits your vehicle and complete your order on the AUTODOC website.
 
 AUTODOC SE is the publisher. The [shop](https://www.autodoc.de) lists the company in its [legal notice](https://www.autodoc.de/services/impressum). The plugin connects to the catalogue service at `https://mcp.autodoc.dev/mcp`. The [plugin repository](https://github.com/AutodocAG/autodoc-claude-plugin) contains the connection settings and the search skill.
 
@@ -29,6 +35,8 @@ Start with the country where you order. For vehicle parts, include the model, bo
 Car and van searches cover 27 European countries. Motorcycle and truck searches cover 26, excluding Ireland. Tyre searches cover 23, excluding Greece, Ireland, Lithuania and Luxembourg. Product ranges vary by shop.
 
 ## Check the result before buying
+
+Delivery estimates are shown when the shop provides them. They are not a delivery guarantee or tracking information for an existing order.
 
 Catalogue results apply to vehicle models. Even a VIN search cannot confirm a fit for your individual vehicle. Check variant restrictions, specifications, safety information, seller, price, stock and delivery terms on the linked product page. Prices and stock can change. If a listing is unclear, [ask AUTODOC for help](https://www.autodoc.de/services/contacts).
 
