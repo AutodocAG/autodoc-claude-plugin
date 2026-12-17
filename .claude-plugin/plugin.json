@@ -1,7 +1,7 @@
 {
   "name": "autodoc",
   "displayName": "AUTODOC",
-  "version": "1.9.11",
+  "version": "1.9.12",
   "description": "Find parts for your vehicle",
   "author": {
     "name": "AUTODOC SE",
@@ -40,5 +40,5 @@
   ],
   "privacyPolicyUrl": "https://www.autodoc.de/services/datenschutz",
   "termsOfServiceUrl": "https://www.autodoc.de/services/agb",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./icon.png"
 }
