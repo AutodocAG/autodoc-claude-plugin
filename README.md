@@ -2,9 +2,9 @@
 
 Find parts, tyres, engine oil and accessories for your car, van, motorcycle or truck.
 
-Tell AUTODOC what you drive and what you’re looking for. If you already know the part number or tyre size, you can start there too.
+Tell AUTODOC what you drive and which part you need. You can also start with a part number or tyre size. For motorcycles, search by make and model only. VIN lookup is available for cars and vans.
 
-Compare brands and prices, see what’s in stock and check when your order could arrive. You can also ask about shipping, payment and returns.
+Compare brands and prices, see what’s in stock and check estimated delivery times. You can also ask how to pay, track a parcel or return a part.
 
 You don’t need an AUTODOC account to search. Products and delivery options vary by country. When you’ve found what you need, check that it fits your vehicle and complete your order on the AUTODOC website.
 
@@ -25,12 +25,20 @@ You can use the remote MCP connector on its own. If the plugin already connects 
 
 ## Try a search
 
+- Find brake pads for my car.
+- Help me choose new tyres.
+- How long does shipping take?
+
+Claude may ask for the vehicle version or tyre size. For shipping times, a destination country is enough to start.
+
+## Examples with more detail
+
 - UK: front discs and pads for a 2015 VW Golf 7 hatchback 1.6 TDI 110 PS front-wheel drive.
 - What is the UK price and availability of BOSCH 0 986 494 104?
 - Find winter tyres in size 205/55 R16 for the UK.
 - How do I return a part bought from AUTODOC UK?
 
-Start with the country where you order. For vehicle parts, include the model, body style, year, engine, power and drive type if known. If more than one version matches, Claude may ask you to choose. You can look up an article number without describing a vehicle.
+For a more specific search, include the country where you order. For vehicle parts, include the model, body style, year, engine, power and drive type if known. If more than one version matches, Claude may ask you to choose. You can look up an article number without describing a vehicle.
 
 Car and van searches cover 27 European countries. Motorcycle and truck searches cover 26, excluding Ireland. Tyre searches cover 23, excluding Greece, Ireland, Lithuania and Luxembourg. Product ranges vary by shop.
 
