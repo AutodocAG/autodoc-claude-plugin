@@ -46,8 +46,9 @@ The Car catalogue covers 27 European countries. Bike and Truck searches cover 26
 
 ## What you can ask AUTODOC
 
-- Find parts for your car, bike or truck by make and model
-- Use a VIN to help identify a vehicle in the Car catalogue
+- Find parts for your car, motorbike or truck by make and model
+- Use your car’s VIN to help find its model
+- Search with a part number or tyre size from a clear photo in supported apps
 - Look up a part by its article number, original equipment (OE) number or barcode (EAN)
 - Search for up to eight types of parts at once, such as brake discs, pads and filters
 - Narrow your search by brand, price, axle or side where available
