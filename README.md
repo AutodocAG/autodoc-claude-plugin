@@ -1,14 +1,12 @@
 # AUTODOC for Claude
 
-Find parts, tyres, engine oil, tools and accessories for your car, bike or truck in AUTODOC’s online shops across Europe
+Find parts, tyres, engine oil, tools and accessories for your car, motorbike or truck in AUTODOC’s online shops across Europe.
 
-Tell AUTODOC what you drive or ride, what you need and where you want it delivered. Write in any language and ask for several parts at once. If you have a car’s VIN, a part number or a tyre size, start with that. Not sure what’s wrong? Describe the noise or the warning light to see which parts are worth checking
+Tell AUTODOC your vehicle, what you need and your country. You can also search by part number, OE number, tyre size or your car’s VIN, and add a budget or a brand to narrow the results. Not sure what’s wrong? Describe the noise or the warning light to see which parts are worth checking.
 
-Compare prices and customer ratings, see what’s in stock and check estimated delivery times where available
+Compare prices, ratings, stock and estimated delivery times, or ask about shipping costs, payment, returns and warranty.
 
-You can also ask how to pay, track a parcel, return a part or make a warranty claim. If you’re doing the work yourself, find repair guides and maintenance tips on AUTODOC CLUB and the AUTODOC blog
-
-You don’t need an AUTODOC account to search. Products and delivery options vary by country, and you place your order on the AUTODOC website. Before you order, compare the original part number with the one on your old part or ask AUTODOC to confirm the fit
+Found what you need? Open it on the AUTODOC website to place your order.
 
 AUTODOC SE is the publisher. The [shop](https://www.autodoc.de) lists the company in its [legal notice](https://www.autodoc.de/services/impressum). The plugin connects to the catalogue service at `https://mcp.autodoc.dev/mcp`. The [plugin repository](https://github.com/AutodocAG/autodoc-claude-plugin) contains the connection settings and the search skill.
 
@@ -65,7 +63,7 @@ The Car catalogue covers 27 European countries. Bike and Truck searches cover 26
 
 Delivery estimates are shown when the shop provides them. They are not a delivery guarantee or tracking information for an existing order.
 
-Catalogue results apply to vehicle models. Even a VIN search cannot confirm a fit for your individual vehicle. Check variant restrictions, specifications, safety information, seller, price, stock and delivery terms on the linked product page. Prices and stock can change. If a listing is unclear, ask Claude for the AUTODOC live chat link for your shop.
+Catalogue results apply to vehicle models. The connector uses a VIN only to find the model. Check variant restrictions, specifications, safety information, seller, price, stock and delivery terms on the linked product page. Prices and stock can change. To have a part confirmed for your own vehicle, give AUTODOC live chat the VIN and the article number. Claude can give you the link for your shop.
 
 You order and pay on the shop website. The connector cannot see an account, change a basket, place an order or retrieve private order data. It does not look up number plates, export the catalogue or monitor prices.
 
