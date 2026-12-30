@@ -78,15 +78,14 @@ You order and pay on the shop website. The connector cannot see an account, chan
 | `search_products` | Shop results for keywords, part numbers, original equipment numbers or EAN barcodes |
 | `product_details` | A product’s specifications, price, availability and any model listing found |
 | `search_tyres` | Compare tyres by size and season. |
-| `shop_help` | AUTODOC help pages and customer service links |
+| `shop_help` | Estimated order totals for selected parts. AUTODOC help pages and customer service links |
 | `show_cards` | Product cards |
-| `show_guide` | An answer drawn as a view: stages, steps, options, facts, delivery cost, estimated total, comparison |
 
 In clients with cards, `cards` and `search_products_from_cards` support the interface. Some clients show only text and links. The plugin also includes the `autodoc-car-parts` skill. In a terminal, ask for article numbers, prices, quantities and product links. If a view fails to load, these details are still useful. A direct connection provides the server tools without installing that skill.
 
 ## Data and privacy
 
-Claude sends search arguments to the catalogue service. They can include country, language, search terms, vehicle details, a part number, a product link, the topic of a question, prior search references and a VIN if supplied. You can start with vehicle specifications instead. When Claude draws an AUTODOC view, it also sends the view's title, items and note, the article IDs with their quantities, and a budget if you gave one. Links to AUTODOC carry three fixed campaign tags (`utm_source`, `utm_medium`, `utm_campaign`) that tell the shop the visit came from the assistant. They hold nothing about you. Avoid sending documents, account details, payment information or order numbers.
+Claude sends search arguments to the catalogue service. They can include country, language, search terms, vehicle details, a part number, a product link, the topic of a question, prior search references and a VIN if supplied. You can start with vehicle specifications instead. For an order estimate, Claude sends search references, article IDs, quantities and any stated budget or delivery country or region. Explanations use the chat itself. Links to AUTODOC carry three fixed campaign tags (`utm_source`, `utm_medium`, `utm_campaign`) that tell the shop the visit came from the assistant. They hold nothing about you. Avoid sending documents, account details, payment information or order numbers.
 
 The service keeps recent suggestions in memory for up to three minutes and card results for up to six hours. To limit repeated vehicle lookups it keeps a keyed fingerprint of the lookup and caller for up to one hour.
 
